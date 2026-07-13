@@ -1,0 +1,431 @@
+<group name="instance=MOD/xml/phalanx.xml" pos="0.0 0.0 0.0" rot="0.0 0.0 0.0">
+	<group name="textura" pos="0.0 -4.6 9.6" rot="0.0 0.0 0.0" prop0="texture=12 0.5" prop2="tags=nocull">
+		<script pos="-0.1 2.4 -10.0" file="MOD/script/zsu ai ap.lua">
+			<script pos="-0.5 -10.7 0.4" file="MOD/ZSU-23-4/ZSU-23-4.lua">
+				<vehicle tags="TABS Name=hemtt nodrive okidokiaa detect=700 fire=450 spread=0.2 gau damage=0.3 slow elite" pos="0.6 11.9 0.5" rot="0.0 0.0 0.0" sound="dumptruck" spring="0.9" damping="0.2" topspeed="90" acceleration="0.1" strength="10" difflock="1" steerassist="0.1" friction="1">
+					<body name="turret" tags="turret" pos="0.0 0.3 -0.4" rot="0.0 0.0 0.0" dynamic="true">
+						<group pos="-0.1 0.0 0.0">
+							<voxbox pos="-0.8 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+								<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+									<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+										<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+											<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+												<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+													<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+														<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+															<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																	<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																		<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																			<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																				<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																					<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																						<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="1 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																							<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																								<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="1 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																									<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																										<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																											<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																												<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																													<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																														<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																															<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																																<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																																	<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="2 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55">
+																																		<voxbox pos="0.0 0.0 0.2" rot="0.0 13.0 0.0" size="3 2 2" offset="39.0 -1.0 -7.0" material="hardmetal" color="0.55 0.55 0.55"/>
+																																	</voxbox>
+																																</voxbox>
+																															</voxbox>
+																														</voxbox>
+																													</voxbox>
+																												</voxbox>
+																											</voxbox>
+																										</voxbox>
+																									</voxbox>
+																								</voxbox>
+																							</voxbox>
+																						</voxbox>
+																					</voxbox>
+																				</voxbox>
+																			</voxbox>
+																		</voxbox>
+																	</voxbox>
+																</voxbox>
+															</voxbox>
+														</voxbox>
+													</voxbox>
+												</voxbox>
+											</voxbox>
+										</voxbox>
+									</voxbox>
+								</voxbox>
+							</voxbox>
+						</group>
+						<voxbox pos="-0.7 0.2 -0.4" rot="180.0 -90.0 0.0" size="10 2 14" offset="44.0 -1.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+						<voxbox pos="-0.5 0.2 0.8" rot="-180.0 0.0 0.0" size="10 2 14" offset="44.0 -1.0 -4.0" material="hardmetal" color="0.55 0.55 0.55">
+							<joint tags="turretx" pos="0.5 0.2 0.7" rot="-90.0 0.0 0.0" type="hinge" size="0.25" rotspring="0"/>
+						</voxbox>
+						<group pos="-0.5 0.0 0.1">
+							<voxbox pos="0.0 1.7 0.3" rot="-180.0 90.0 0.0" size="6 15 2" offset="46.0 -14.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+							<voxbox pos="0.0 0.6 0.5" rot="-180.0 90.0 0.0" size="10 1 2" offset="43.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+							<voxbox pos="0.0 0.6 0.5" rot="180.0 90.0 80.0" size="11 2 2" offset="43.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+							<group pos="-0.1 0.8 0.4">
+								<voxbox pos="0.1 0.0 0.1" rot="180.0 90.0 80.0" size="1 1 2" offset="53.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								<voxbox pos="0.1 0.3 0.05" rot="180.0 90.0 80.0" size="1 1 2" offset="53.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								<voxbox pos="0.1 0.6 0.0" rot="180.0 90.0 80.0" size="1 1 2" offset="53.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+							</group>
+							<group pos="-0.1 0.8 -0.4" rot="0.0 -180.0 0.0">
+								<voxbox pos="0.1 0.0 0.1" rot="180.0 90.0 80.0" size="1 1 2" offset="53.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								<voxbox pos="0.1 0.3 0.05" rot="180.0 90.0 80.0" size="1 1 2" offset="53.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								<voxbox pos="0.1 0.6 0.0" rot="180.0 90.0 80.0" size="1 1 2" offset="53.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+							</group>
+							<voxbox pos="-0.2 0.5 0.5" rot="180 0 20" size="2 5 10" offset="43.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+							<voxbox pos="-0.2 0.6 -0.5" rot="-180.0 -90.0 80.0" size="11 2 2" offset="43.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+						</group>
+						<group pos="0.5 0.0 0.1" rot="0.0 -180.0 0.0">
+							<voxbox pos="0.0 1.7 0.3" rot="-180.0 90.0 0.0" size="6 15 2" offset="46.0 -14.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+							<voxbox tags="nocol nocull" pos="0.05 1.5 0.2" rot="-180.0 90.0 0.0" size="4 3 2" offset="47.0 -13.0 -4.0" material="hardmetal" color="0.25 0.27 0.2"/>
+							<voxbox tags="nocol nocull" pos="1.15 1.5 0.2" rot="-180.0 90.0 0.0" size="4 3 2" offset="47.0 -13.0 -4.0" material="hardmetal" color="0.25 0.27 0.2"/>
+							<voxbox pos="0.0 0.6 0.5" rot="-180.0 90.0 0.0" size="10 1 2" offset="43.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+							<voxbox pos="0.0 0.6 0.5" rot="180.0 90.0 80.0" size="11 2 2" offset="43.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+							<group pos="-0.1 0.8 0.4">
+								<voxbox pos="0.1 0.0 0.1" rot="180.0 90.0 80.0" size="1 1 2" offset="53.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								<voxbox pos="0.1 0.3 0.05" rot="180.0 90.0 80.0" size="1 1 2" offset="53.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								<voxbox pos="0.1 0.6 0.0" rot="180.0 90.0 80.0" size="1 1 2" offset="53.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+							</group>
+							<group pos="-0.1 0.8 -0.4" rot="0.0 -180.0 0.0">
+								<voxbox pos="0.1 0.0 0.1" rot="180.0 90.0 80.0" size="1 1 2" offset="53.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								<voxbox pos="0.1 0.3 0.05" rot="180.0 90.0 80.0" size="1 1 2" offset="53.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								<voxbox pos="0.1 0.6 0.0" rot="180.0 90.0 80.0" size="1 1 2" offset="53.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+							</group>
+							<voxbox pos="-0.2 0.5 0.5" rot="180 0 20" size="2 5 10" offset="43.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+							<voxbox pos="-0.2 0.6 -0.5" rot="-180.0 -90.0 80.0" size="11 2 2" offset="43.0 0.0 -4.0" material="hardmetal" color="0.55 0.55 0.55"/>
+						</group>
+					</body>
+					<body name="gun" tags="gun" pos="0.0 1.8 -2.8" rot="0.0 0.0 0.0" dynamic="true">
+						<voxbox pos="0.35 -0.3 2.0" size="1 6 9" offset="52.0 -14.0 -5.0" material="hardmetal" color="0.55 0.55 0.55">
+							<group pos="-0.35 -0.1 0.4" rot="0.0 180.0 0.0">
+								<group pos="-0.05 0.6 0.15" prop0="texture=12 0.1">
+									<voxbox pos="0.15 0.0 0.05" rot="0.0 30.0 0.0" size="1 14 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+										<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+											<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+												<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+													<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+														<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+													</voxbox>
+												</voxbox>
+											</voxbox>
+											<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+												<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+													<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+														<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+															<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+														</voxbox>
+													</voxbox>
+												</voxbox>
+												<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+													<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+														<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+															<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+															</voxbox>
+														</voxbox>
+													</voxbox>
+													<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+														<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+															<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																	<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																</voxbox>
+															</voxbox>
+														</voxbox>
+														<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+															<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																	<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																		<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																	</voxbox>
+																</voxbox>
+															</voxbox>
+															<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																	<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																		<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																			<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																		</voxbox>
+																	</voxbox>
+																</voxbox>
+																<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																	<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																		<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																			<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																				<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																			</voxbox>
+																		</voxbox>
+																	</voxbox>
+																	<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																		<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																			<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																				<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																					<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																				</voxbox>
+																			</voxbox>
+																		</voxbox>
+																		<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																			<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																				<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																					<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																						<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																					</voxbox>
+																				</voxbox>
+																			</voxbox>
+																			<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																				<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																					<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																						<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																							<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																						</voxbox>
+																					</voxbox>
+																				</voxbox>
+																				<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																					<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																						<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																							<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																								<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																							</voxbox>
+																						</voxbox>
+																					</voxbox>
+																					<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																						<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																							<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																								<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																									<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																								</voxbox>
+																							</voxbox>
+																						</voxbox>
+																						<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																							<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																								<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																									<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																										<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																									</voxbox>
+																								</voxbox>
+																							</voxbox>
+																							<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																								<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																									<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																										<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																											<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																										</voxbox>
+																									</voxbox>
+																								</voxbox>
+																								<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																									<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																										<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																											<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																												<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																											</voxbox>
+																										</voxbox>
+																									</voxbox>
+																									<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																										<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																											<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																												<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																													<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																												</voxbox>
+																											</voxbox>
+																										</voxbox>
+																										<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																											<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																												<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																													<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																														<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																													</voxbox>
+																												</voxbox>
+																											</voxbox>
+																											<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																												<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																													<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																														<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																															<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																														</voxbox>
+																													</voxbox>
+																												</voxbox>
+																												<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																													<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																														<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																															<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																																<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																															</voxbox>
+																														</voxbox>
+																													</voxbox>
+																													<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																														<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																															<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																																<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																																	<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																																</voxbox>
+																															</voxbox>
+																														</voxbox>
+																														<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																															<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																																<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																																	<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																																		<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																																	</voxbox>
+																																</voxbox>
+																															</voxbox>
+																															<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																																<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																																	<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																																		<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																																			<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																																		</voxbox>
+																																	</voxbox>
+																																</voxbox>
+																																<voxbox pos="0.074 0.0 0.003" rot="0.0 15.0 0.0" size="1 14 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																																	<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																																		<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																																			<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+																																				<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+																																			</voxbox>
+																																		</voxbox>
+																																	</voxbox>
+																																</voxbox>
+																															</voxbox>
+																														</voxbox>
+																													</voxbox>
+																												</voxbox>
+																											</voxbox>
+																										</voxbox>
+																									</voxbox>
+																								</voxbox>
+																							</voxbox>
+																						</voxbox>
+																					</voxbox>
+																				</voxbox>
+																			</voxbox>
+																		</voxbox>
+																	</voxbox>
+																</voxbox>
+															</voxbox>
+														</voxbox>
+													</voxbox>
+												</voxbox>
+											</voxbox>
+										</voxbox>
+										<voxbox pos="0.1 1.4 0.1" rot="40.0 -180.0 0.0" size="1 1 1" offset="46.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+											<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+												<voxbox pos="0.0 0.1 0.0" rot="15" size="1 1 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56">
+													<voxbox pos="0.0 0.1 0.0" rot="20" size="1 2 1" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+												</voxbox>
+											</voxbox>
+										</voxbox>
+									</voxbox>
+									<voxbox pos="0.5 0.7 -0.45" rot="0" size="2 1 5" offset="45.0 -10.0 -5.0" material="hardmetal" color="0.56 0.56 0.56"/>
+									<voxbox pos="0.47 0.65 -0.45" rot="0.0 0.0 -45.0" size="2 2 5" offset="45.0 -11.0 -5.0" material="hardmetal" color="0.65 0.65 0.65"/>
+									<voxbox pos="0.55 0.8 -0.45" size="1 1 5" offset="45.0 -11.0 -5.0" material="hardmetal" color="0.56 0.56 0.56"/>
+									<voxbox pos="0.55 0.835 -0.04" size="1 1 1" offset="45.0 -11.0 -1.0" material="hardmetal" color="0.29 0.29 0.29"/>
+									<group pos="0.6 0.825 -0.2">
+										<voxbox pos="-0.025 0.0 -0.25" size="1 1 5" offset="45.0 -11.0 -5.0" material="hardmetal" color="0.56 0.56 0.56"/>
+										<voxbox pos="-0.025 0.025 -0.25" size="1 1 5" offset="45.0 -11.0 -5.0" material="hardmetal" color="0.56 0.56 0.56"/>
+										<voxbox pos="-0.075 0.025 -0.25" size="1 1 5" offset="45.0 -11.0 -5.0" material="hardmetal" color="0.56 0.56 0.56"/>
+										<voxbox pos="-0.075 0.0 -0.25" size="1 1 5" offset="45.0 -11.0 -5.0" material="hardmetal" color="0.56 0.56 0.56"/>
+									</group>
+									<voxbox pos="0.3 0.7 -0.3" rot="0" size="2 1 2" offset="45.0 -10.0 -3.0" material="hardmetal" color="0.56 0.56 0.56"/>
+								</group>
+								<voxbox pos="0.45 0.7 0.4" rot="-180.0 90.0 0.0" size="9 1 9" offset="45.0 -10.0 -11.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								<group pos="0.3 0.7 0.7" rot="-180.0 180.0 0.0">
+									<voxbox name="asb" pos="-0.16 0.0 -0.3" rot="-17.5 23.5 -9.8" size="1 1 7" offset="47.0 -10.0 -3.0" material="hardmetal" color="0.55 0.55 0.55"/>
+									<voxbox name="asb" pos="-0.16 0.6 -0.34" rot="17.5 23.5 9.8" size="1 1 7" offset="47.0 -10.0 -3.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								</group>
+								<group pos="-0.3 0.0 0.7" rot="0.0 0.0 0.0">
+									<voxbox name="asb" pos="-0.16 0.0 -0.3" rot="-17.5 23.5 -9.8" size="1 1 7" offset="47.0 -10.0 -3.0" material="hardmetal" color="0.55 0.55 0.55"/>
+									<group pos="0.1 0.3 0.0">
+										<voxbox name="asb" pos="-0.26 0.0 -0.3" rot="0.0 30.0 0.0" size="1 1 7" offset="47.0 -10.0 -3.0" material="hardmetal" color="0.55 0.55 0.55"/>
+									</group>
+									<group pos="0.6 0.4 -0.1" rot="-180.0 0.0 0.0">
+										<voxbox name="asb" pos="-0.26 0.0 -0.3" rot="0.0 30.0 0.0" size="1 1 7" offset="47.0 -10.0 -3.0" material="hardmetal" color="0.55 0.55 0.55"/>
+										<voxbox name="asb" pos="-0.36 -0.1 -0.4" rot="17.0 0.0 0.0" size="1 1 7" offset="47.0 -10.0 -3.0" material="hardmetal" color="0.55 0.55 0.55"/>
+										<voxbox name="asb" pos="-0.36 0.1 -0.35" rot="-17.0 0.0 0.0" size="1 1 7" offset="47.0 -10.0 -3.0" material="hardmetal" color="0.55 0.55 0.55"/>
+									</group>
+									<voxbox name="asb" pos="-0.16 0.6 -0.34" rot="17.5 23.5 9.8" size="1 1 7" offset="47.0 -10.0 -3.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								</group>
+								<voxbox pos="-0.068 0.0 0.303" rot="180.0 70.0 0.0" size="9 1 4" offset="45.0 -9.0 -6.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								<voxbox pos="0.45 0.1 0.4" rot="-180.0 90.0 0.0" size="9 1 9" offset="45.0 -10.0 -11.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								<voxbox pos="0.45 0.2 0.4" rot="-160.0 90.0 0.0" size="9 1 3" offset="45.0 -10.0 -11.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								<voxbox pos="-0.4 0.2 -0.5" rot="-160.0 -90.0 0.0" size="9 1 3" offset="45.0 -10.0 -11.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								<voxbox tags="Part=Breech" pos="0.15 0.5 1.0" rot="-180.0 90.0 0.0" size="1 3 3" offset="45.0 -11.0 -8.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								<body pos="0.05 0.5 0.3" rot="180.0 90.0 0.0" dynamic="true">
+									<voxbox tags="invisible Barrel" pos="0.39 0.05 -0.05" size="2 2 2" offset="0.0 0.0 0.0" material="hardmetal">
+										<vox tags="Barrel" pos="-0.4 -0.05 0.1" rot="0.0 -90.0 0.0" file="MOD/TABS/phalanx/hemtt.vox" object="minigun" scale="0.08"/>
+										<joint tags="minigun spinupseconds=6 Barrels=6" pos="0.2 0.1 0.1" rot="0.0 -90.0 0.0" type="hinge"/>
+									</voxbox>
+								</body>
+								<voxbox pos="0.15 0.5 0.2" rot="-180.0 90.0 0.0" size="6 3 3" offset="40.0 -11.0 -8.0" material="hardmetal" color="0.07 0.07 0.07">
+									<vox pos="-0.09 0.0 0.15" rot="0.0 -90.0 0.0" file="MOD/TABS/phalanx/hemtt.vox" object="minigun" scale="0.08"/>
+								</voxbox>
+								<voxbox pos="0.45 0.6 0.4" rot="180.0 90.0 0.0" size="9 6 1" offset="45.0 -14.0 -3.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								<voxbox pos="0.45 0.6 -0.3" rot="180.0 90.0 0.0" size="2 1 8" offset="52.0 -14.0 -3.0" material="hardmetal" color="0.55 0.55 0.55"/>
+								<group pos="0.05 -0.5 0.0">
+									<group pos="-0.1 0.0 0.0">
+										<voxbox pos="0.15 0.09 -0.7" rot="0" size="1 3 14" offset="45.0 -12.99999 -14.0" material="hardmetal" color="0.55 0.55 0.55"/>
+										<voxbox pos="-0.17 0.075 -0.7" rot="0" size="1 3 14" offset="45.0 -12.99999 -14.0" material="hardmetal" color="0.55 0.55 0.55"/>
+										<voxbox pos="0.077 -0.005 -0.7" rot="0" size="1 5 14" offset="45.0 -13.99999 -14.0" material="hardmetal" color="0.55 0.55 0.55"/>
+										<voxbox pos="-0.08 0.05 -0.7" rot="0" size="1 4 14" offset="45.0 -12.99999 -14.0" material="hardmetal" color="0.55 0.55 0.55"/>
+									</group>
+									<group pos="0.0 -12.8 0.0" prop0="tags=Ammo_Size=25">
+										<voxbox pos="-0.15 13.2 -0.7" rot="0.0 0.0 20.0" size="1 1 14" offset="45.0 -10.0 -14.0" material="hardmetal" color="0.55 0.55 0.55">
+											<voxbox pos="-0.06 -0.029 0.0" rot="0.0 0.0 20.0" size="1 1 14" offset="45.0 -10.0 -14.0" material="hardmetal" color="0.55 0.55 0.55">
+												<voxbox pos="-0.06 -0.029 0.0" rot="0.0 0.0 20.0" size="1 1 14" offset="45.0 -10.0 -14.0" material="hardmetal" color="0.55 0.55 0.55">
+													<voxbox pos="-0.06 -0.029 0.0" rot="0.0 0.0 20.0" size="1 1 14" offset="45.0 -10.0 -14.0" material="hardmetal" color="0.55 0.55 0.55">
+														<voxbox pos="-0.06 -0.029 0.0" rot="0.0 0.0 20.0" size="1 1 14" offset="45.0 -10.0 -14.0" material="hardmetal" color="0.55 0.55 0.55">
+															<voxbox pos="-0.06 -0.029 0.0" rot="0.0 0.0 20.0" size="1 1 14" offset="45.0 -10.0 -14.0" material="hardmetal" color="0.55 0.55 0.55">
+																<voxbox pos="-0.06 -0.029 0.0" rot="0.0 0.0 20.0" size="1 1 14" offset="45.0 -10.0 -14.0" material="hardmetal" color="0.55 0.55 0.55">
+																	<voxbox pos="-0.06 -0.029 0.0" rot="0.0 0.0 20.0" size="1 1 14" offset="45.0 -10.0 -14.0" material="hardmetal" color="0.55 0.55 0.55">
+																		<voxbox pos="-0.06 -0.029 0.0" rot="0.0 0.0 20.0" size="1 1 14" offset="45.0 -10.0 -14.0" material="hardmetal" color="0.55 0.55 0.55">
+																			<voxbox pos="-0.06 -0.029 0.0" rot="0.0 0.0 20.0" size="1 1 14" offset="45.0 -10.0 -14.0" material="hardmetal" color="0.55 0.55 0.55">
+																				<voxbox pos="-0.06 -0.029 0.0" rot="0.0 0.0 20.0" size="1 1 14" offset="45.0 -10.0 -14.0" material="hardmetal" color="0.55 0.55 0.55">
+																					<voxbox pos="-0.06 -0.029 0.0" rot="0.0 0.0 20.0" size="1 1 14" offset="45.0 -10.0 -14.0" material="hardmetal" color="0.55 0.55 0.55">
+																						<voxbox pos="-0.06 -0.029 0.0" rot="0.0 0.0 20.0" size="1 1 14" offset="45.0 -10.0 -14.0" material="hardmetal" color="0.55 0.55 0.55">
+																							<voxbox pos="-0.06 -0.029 0.0" rot="0.0 0.0 20.0" size="1 1 14" offset="45.0 -10.0 -14.0" material="hardmetal" color="0.55 0.55 0.55">
+																								<voxbox pos="-0.06 -0.029 0.0" rot="0.0 0.0 20.0" size="1 1 14" offset="45.0 -10.0 -14.0" material="hardmetal" color="0.55 0.55 0.55">
+																									<voxbox pos="-0.06 -0.029 0.0" rot="0.0 0.0 20.0" size="1 1 14" offset="45.0 -10.0 -14.0" material="hardmetal" color="0.55 0.55 0.55">
+																										<voxbox pos="-0.06 -0.029 0.0" rot="0.0 0.0 20.0" size="1 1 14" offset="45.0 -10.0 -14.0" material="hardmetal" color="0.55 0.55 0.55">
+																											<voxbox pos="0.077 -0.405 0.0" rot="0.0 0.0 20.0" size="1 5 14" offset="45.0 -13.99999 -14.0" material="hardmetal" color="0.55 0.55 0.55"/>
+																										</voxbox>
+																									</voxbox>
+																								</voxbox>
+																							</voxbox>
+																						</voxbox>
+																					</voxbox>
+																				</voxbox>
+																			</voxbox>
+																		</voxbox>
+																	</voxbox>
+																</voxbox>
+															</voxbox>
+														</voxbox>
+													</voxbox>
+												</voxbox>
+											</voxbox>
+										</voxbox>
+									</group>
+								</group>
+								<script pos="5.1 -0.3 21.8" file="MOD/assets/script/laser-high.lua">
+									<instance pos="-5.1 0.65 -20.5" rot="270.0 0.0.0 0.0" file="MOD/assets/prefab/laser_machine_purple.xml"/>
+								</script>
+							</group>
+							<light name="MG Emitter" tags="barrelpos" pos="-0.35 0.25 -0.7" rot="0.0 -180.0 0.0" type="cone" angle="20" size="0.5" reach="0.5"/>
+							<joint name="Gun Joint" tags="turrety" pos="0.15 0.15 0.5" rot="0.0 90.0 0.0" type="hinge" size="0.15" rotspring="0.1" limits="-10 80" sound="true"/>
+						</voxbox>
+					</body>
+					<body tags="Part=Hull hull" pos="-0.05 -0.2 -0.4" rot="0.0 0.0 0.0" dynamic="true">
+						<vox tags="RHA=120 component=chassis nocull" pos="0.0 -0.01 0.1" density="5" file="MOD/TABS/phalanx/Military ship.vox" object="mm20 base"/>
+					</body>
+				</vehicle>
+			</script>
+		</script>
+	</group>
+</group>
+

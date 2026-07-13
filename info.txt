@@ -1,0 +1,4 @@
+name = Quilez Laser Phalanx CIWS
+author = oxy, Okidoki
+description = Modified Phalanx to use the Quilez Laser instead of Vulcan rounds
+tags = Content, Tool, Global

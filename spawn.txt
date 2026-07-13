@@ -1,0 +1,14 @@
+xml/phalanx.xml : 1. Laser Phalanx CIWS/Laser Phalanx
+xml/phalanx-low.xml : 1. Laser Phalanx CIWS/Laser Phalanx Low Powered
+xml/phalanx-high.xml : 1. Laser Phalanx CIWS/Laser Phalanx High Powered
+
+xml/pp-phalanx.xml : 2. Pinpoint Laser Phalanx CIWS/Laser Phalanx
+xml/pp-phalanx-low.xml : 2. Pinpoint Laser Phalanx CIWS/Laser Phalanx Low Powered
+xml/pp-phalanx-high.xml : 2. Pinpoint Laser Phalanx CIWS/Laser Phalanx High Powered
+
+xml/aa-phalanx.xml : 3. Active Laser Phalanx CIWS/Laser Phalanx
+xml/aa-phalanx-low.xml : 3. Active Laser Phalanx CIWS/Laser Phalanx Low Powered
+xml/aa-phalanx-high.xml : 3. Active Laser Phalanx CIWS/Laser Phalanx High Powered
+xml/ap-phalanx.xml : 3. Active Laser Phalanx CIWS/Pinpoint Laser Phalanx
+xml/ap-phalanx-low.xml : 3. Active Laser Phalanx CIWS/Pinpoint Laser Phalanx Low Powered
+xml/ap-phalanx-high.xml : 3. Active Laser Phalanx CIWS/Pinpoint Laser Phalanx High Powered

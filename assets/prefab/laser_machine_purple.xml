@@ -1,0 +1,9 @@
+<prefab version="0.9.0">
+	<group id_="331370240" name="Emitter" pos="0.1 4.1 0.1">
+		<voxbox id_="166733760" name="Emitter" tags="emitter unbreakable" pos="-0.1 0.2 -0.1" rot="0.0 0.0 0.0" size="2 1 2" color="1 0 1" pbr="0 0 0 20">
+			<location id_="61083280" name="Emitter" tags="emitter" pos="0.1 0.0 0.1" rot="-90.0 0.0 0.0"/>
+			<light id_="602968000" name="laser_light" pos="0.1 -0.1 0.1" rot="90.0 0.0 0.0" color="1 .25 .05" scale="15" angle="170" size="0.1" fogiter="1" glare="0.25"/>
+		</voxbox>
+	</group>
+</prefab>
+
